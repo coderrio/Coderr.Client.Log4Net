@@ -22,7 +22,7 @@
 		<PackageProjectUrl>https://coderr.io</PackageProjectUrl>
 	</PropertyGroup>
 	<ItemGroup>
-		<PackageReference Include="log4net" Version="2.0.13" />
+		<PackageReference Include="log4net" Version="3.3.0" />
 		<PackageReference Include="Coderr.Client">
 			<Version>2.0.5</Version>
 		</PackageReference>
